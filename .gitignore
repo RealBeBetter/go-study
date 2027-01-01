@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Go build artifacts
+*.exe
+*.test
+*.out
+coverage.out
+/vendor/
+
+# Local hosts output / backups
+/hosts
+*.bak.*
