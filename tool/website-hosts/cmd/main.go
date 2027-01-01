@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/RealBeBetter/go_study/tool/website-hosts/internal/hosts"
+	"github.com/RealBeBetter/go-study/tool/website-hosts/internal/hosts"
 )
 
 func main() {
